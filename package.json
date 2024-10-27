@@ -1,0 +1,20 @@
+{
+  "name": "isi",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "preview": "vite preview",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "Ahmad SHAHWAN",
+  "license": "ISC",
+  "description": "Ingénierie des Systèmes d'Information",
+  "devDependencies": {
+    "vite": "^5.4.10"
+  },
+  "dependencies": {
+    "reveal.js": "^5.1.0"
+  }
+}
